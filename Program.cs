@@ -16,7 +16,6 @@ class Program
         int target3=2;
         Console.WriteLine(FindTarget(numbers3,target3));
     }
-
    static string FindTarget(int[] numbers, int target)
     {
     for (int i = 0; i < numbers.Length; i++)
